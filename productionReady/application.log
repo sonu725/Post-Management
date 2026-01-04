@@ -1,0 +1,36 @@
+2025-12-31T20:55:10.331+05:30  INFO 14940 --- [productionReady] [main] c.s.ProductionReadyApplicationTests      : Starting ProductionReadyApplicationTests using Java 24.0.1 with PID 14940 (started by Sonu Kumar in D:\productionReady\productionReady)
+2025-12-31T20:55:10.333+05:30  INFO 14940 --- [productionReady] [main] c.s.ProductionReadyApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2025-12-31T20:55:11.390+05:30  INFO 14940 --- [productionReady] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-31T20:55:11.487+05:30  INFO 14940 --- [productionReady] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 80 ms. Found 1 JPA repository interface.
+2025-12-31T20:55:12.349+05:30  INFO 14940 --- [productionReady] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-31T20:55:12.425+05:30  INFO 14940 --- [productionReady] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.39.Final
+2025-12-31T20:55:12.473+05:30  INFO 14940 --- [productionReady] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-31T20:55:12.631+05:30  INFO 14940 --- [productionReady] [main] o.h.e.boot.internal.EnversServiceImpl    : Envers integration enabled? : true
+2025-12-31T20:55:12.893+05:30  INFO 14940 --- [productionReady] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-31T20:55:12.934+05:30  INFO 14940 --- [productionReady] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-31T20:55:13.127+05:30  INFO 14940 --- [productionReady] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@30c8c6ab
+2025-12-31T20:55:13.129+05:30  INFO 14940 --- [productionReady] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-31T20:55:13.181+05:30  WARN 14940 --- [productionReady] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-31T20:55:13.200+05:30  INFO 14940 --- [productionReady] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-31T20:55:13.471+05:30  INFO 14940 --- [productionReady] [main] o.h.e.c.i.m.AuditMetadataGenerator       : Adding properties for entity: com.spring.enitiy.PostEntity
+2025-12-31T20:55:14.280+05:30  INFO 14940 --- [productionReady] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-31T20:55:14.368+05:30  INFO 14940 --- [productionReady] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-31T20:55:15.137+05:30  WARN 14940 --- [productionReady] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-31T20:55:15.599+05:30  INFO 14940 --- [productionReady] [main] c.s.ProductionReadyApplicationTests      : Started ProductionReadyApplicationTests in 5.804 seconds (process running for 7.472)
+2025-12-31T20:55:16.032+05:30 TRACE 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : Entry into the getEmpById
+2025-12-31T20:55:16.221+05:30  INFO 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : data retrieve successfully
+2025-12-31T20:55:16.243+05:30  INFO 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : Entering into getAllEmployee
+2025-12-31T20:55:16.244+05:30 TRACE 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : tracing the data
+2025-12-31T20:55:16.257+05:30  INFO 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : data retrived succefully
+2025-12-31T20:55:16.262+05:30 TRACE 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : Entering into the createNewEmp
+2025-12-31T20:55:16.301+05:30 TRACE 14940 --- [productionReady] [main] com.spring.clients.EmployeeClinetImpl    : successfully created new employee EmployeeDto(id=1804, name=golu, email=gl@gmail.com, age=20, dateOfJoining=2025-12-01, isActive=true, role=USER, salary=5000.0)
+2025-12-31T20:55:16.314+05:30  INFO 14940 --- [productionReady] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-31T20:55:16.317+05:30  INFO 14940 --- [productionReady] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-31T20:55:16.330+05:30  INFO 14940 --- [productionReady] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
